@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #dda15e;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shitolpati {
+    width: 840px;
+    height: 450px;
+    display: flex;
+    flex-wrap: wrap;
+    border: 15px solid #432818;
+}
+
+.strip {
+    width: 40px;
+    height: 30px;
+}
+
+.lightStr {
+    background-color: #ffe6a7; 
+}
+
+.darkStr {
+    background-color: #99582a; 
+}
+
+.redStr {
+    background-color: #6f1d1b; 
+}
+
+.greenStr {
+    background-color: #606c38; 
+}
